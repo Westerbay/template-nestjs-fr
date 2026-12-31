@@ -1,0 +1,40 @@
+{
+  "name": "@workspace/email",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@workspace/core": "workspace:*",
+    "@workspace/i18n": "workspace:*",
+    "@react-email/render": "2.1.0",
+    "nodemailer": "10.1.4",
+    "react": "^19.2.6",
+    "zod": "4.6.7",
+    "@workspace/contracts": "workspace:*",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "24.5.2",
+    "@types/react": "^19",
+    "@types/nodemailer": "7.0.11",
+    "typescript": "5.9.3",
+    "vitest": "5.0.5",
+    "eslint": "9.36.0",
+    "@tanstack/eslint-config": "0.3.2",
+    "@types/react-dom": "^19"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "prefixLocales": false,
+  "routes": [
+    { "path": "/", "localized": [["fr", "/"]] },
+    { "path": "/sign-in", "localized": [["fr", "/connexion"]] },
+    { "path": "/sign-up", "localized": [["fr", "/inscription"]] },
+    { "path": "/verify-email", "localized": [["fr", "/verification-email"]] },
+    { "path": "/email-verified", "localized": [["fr", "/adresse-confirmee"]] },
+    {
+      "path": "/forgot-password",
+      "localized": [["fr", "/mot-de-passe-oublie"]]
+    },
+    {
+      "path": "/reset-password",
+      "localized": [["fr", "/nouveau-mot-de-passe"]]
+    }
+  ]
+}
